@@ -13,7 +13,7 @@
     "asserts": "^4.0.2",
     "affine-reader": "workspace:*",
     "cli-progress": "^3.12.0",
-    "esbuild": "^0.17.10",
+    "esbuild": "^0.28.1",
     "yargs": "^17.7.1",
     "tsx": "^3.12.3"
   },
